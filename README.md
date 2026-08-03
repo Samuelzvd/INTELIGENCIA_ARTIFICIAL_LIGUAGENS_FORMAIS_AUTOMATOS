@@ -1,0 +1,2 @@
+# INTELIGENCIA_ARTIFICIAL_LIGUAGENS_FORMAIS_AUTOMATOS
+Projetos e atividades realizados no curso
